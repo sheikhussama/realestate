@@ -1,0 +1,33 @@
+
+
+.detailWrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2em;
+}
+.color {
+    color: black;
+}
+
+.heading {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: black;
+}
+.priceChart {
+ max-width: 600px;
+ margin-top: 2rem;
+} 
+
+.map{
+  margin-top: 2rem;
+}
+
+
+
+          .mapContainer {
+            height: 350px;
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 1rem;
+          }
